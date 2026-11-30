@@ -76,6 +76,9 @@
                   <li>
                     <span class="font-bold">Retake wait time:</span> None
                   </li>
+                  <li>
+                    <span class="font-bold">Passing Score</span> 80%
+                  </li>
                 </ul>
               </div>
             </div>
