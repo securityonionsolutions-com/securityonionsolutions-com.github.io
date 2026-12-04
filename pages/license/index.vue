@@ -1,7 +1,7 @@
 <template>
   <div class="xs:px-12">
     <PageNav page-name="Security Onion" :links="links" />
-    <SubHero id="download-before" class="hero-software">
+    <SubHero id="download-before" wide class="hero-software">
       <template #header>
         License
       </template>
