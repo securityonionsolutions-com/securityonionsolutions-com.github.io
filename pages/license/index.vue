@@ -1,13 +1,13 @@
 <template>
   <div class="xs:px-12">
     <PageNav page-name="Security Onion" :links="links" />
-    <SubHero id="download-before" class="hero-software">
+    <SubHero id="download-before" wide class="hero-software">
       <template #header>
         License
       </template>
       <template #body>
         <div class="text-center">
-          Security Onion is licensed under the terms of the Elastic License 2.0 (ELv2)
+          The Elastic License 2.0 (ELv2) set forth below applies to Security Onion software, including Security Onion and Security Onion Pro, and to all features and functionality of such software, whether made available without charge or accessible through a license key.
         </div>
       </template>
     </SubHero>
