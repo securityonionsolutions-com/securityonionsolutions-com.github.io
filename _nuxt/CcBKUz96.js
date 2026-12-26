@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{I as e,Q as a,_ as i,lt as r,n,t,z as o}from"#entry";import s from"./CeioTT2o.js";var c={},l={class:`flex items-center pt-4`},u=t(c,[[`render`,function(t,c){return a(),e(`div`,l,[o(n,null,{default:r(()=>[o(s,{mode:`contact_us`,text:(t._.provides[i]||t.$route).query.text,source:(t._.provides[i]||t.$route).query.event_source,onClose:c[0]||=e=>t.showModal=!1},null,8,[`text`,`source`])]),_:1})])}]]);export{u as default};
